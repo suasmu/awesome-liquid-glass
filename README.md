@@ -31,6 +31,8 @@ Maintained by [SUASM](https://suasm.com) — try the live playground at [suasm.c
 - [css-liquid-glass](https://github.com/nordify/css-liquid-glass) - Real refraction of the live page with an SVG displacement filter in CSS backdrop-filter, no WebGL.
 - [hyalite](https://github.com/vii-cae/hyalite--liquid-glass) - Real refraction liquid glass for the web in one file, no WebGL and no build step.
 - [ios26-design-system](https://github.com/seunghan91/ios26-design-system) - iOS 26 Liquid Glass design tokens and components for Svelte, Rails, and the web.
+- [LiquidGlass-Vue](https://github.com/TuDouPn/LiquidGlass-Vue) - Liquid Glass component library for Vue 3 with real-time WebGL2 refraction, chromatic dispersion, and spring-driven interactions.
+- [@shulya/liquid-glass](https://github.com/shulya-tech/liquid-glass) - Lightweight Liquid Glass optical UI engine with real-time refraction for React, Vue, Svelte, Angular, SolidJS, and vanilla JS.
 
 ## Mobile and cross-platform
 
@@ -45,6 +47,8 @@ Maintained by [SUASM](https://suasm.com) — try the live playground at [suasm.c
 - [LiquidGlassKit](https://github.com/DnV1eX/LiquidGlassKit) - Backport of Apple's Liquid Glass system for iOS 13-18 with native API parity.
 - [LiquidGlass](https://github.com/metneo/LiquidGlass) - Liquid Glass fallback for older Apple platforms with the same API as the native effect.
 - [dm-swift-swiftui-liquid-glass](https://github.com/dambertmunoz/dm-swift-swiftui-liquid-glass) - Reusable Liquid Glass components and utilities for SwiftUI on iOS 26.
+- [liquid_glass_suite](https://github.com/AokazeNozomi/liquid_glass_suite) - Flutter monorepo of iOS 26/27 Liquid Glass UI primitives, adaptive foldable layouts, and media playback chrome.
+- [IconKit](https://github.com/jhao941/IconKit) - Renders Liquid Glass app icons from Icon Composer documents in SwiftUI and on the web with WebGPU.
 
 ## Apple official
 
